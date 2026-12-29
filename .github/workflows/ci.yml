@@ -204,7 +204,7 @@ jobs:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
     
     - name: Connect to Kubernetes
-      uses: AmyJeanes/Abyss-Infrastructure/.github/actions/connect-k8s@976f3266911cb34c7936e34251df68106fd2ba71 # main
+      uses: AmyJeanes/Abyss-Infrastructure/.github/actions/connect-k8s@205d755e1ed8d2a41cab44ae2f1e53f82b22aa9d # main
       with:
         kubeconfig: "${{ secrets.KUBECONFIG }}"
         hostname: "${{ vars.KUBERNETES_API_HOSTNAME }}"
@@ -224,4 +224,4 @@ jobs:
 
     - name: Disconnect from Kubernetes
       if: always()
-      uses: AmyJeanes/Abyss-Infrastructure/.github/actions/disconnect-k8s@976f3266911cb34c7936e34251df68106fd2ba71 # main
+      uses: AmyJeanes/Abyss-Infrastructure/.github/actions/disconnect-k8s@205d755e1ed8d2a41cab44ae2f1e53f82b22aa9d # main
